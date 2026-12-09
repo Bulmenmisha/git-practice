@@ -1,0 +1,16 @@
+ 1045  ssh ec2-user@linux.itcareerhub.de
+ 1046  ssh ec2-user@linux.itcareerhub.de
+ 1047  mkdir -p ~/linux-HW/hw12\ncd ~/linux-HW/hw12\ngit clone git@github.com:Bulmenmisha/git-practice.git\ncd git-practice
+ 1048  ls -a\ngit log --oneline\ngit branch
+ 1049  git checkout -b feature
+ 1050  echo "# git-practice" > README.md\necho "Учебный репозиторий: ветки, amend, merge." >> README.md\necho ".DS_Store" >> .gitignore
+ 1051  git status
+ 1052  git add README.md .gitignore\ngit commit -m "Add README and update .gitignore"\ngit push -u origin feature
+ 1053  git push
+ 1054  git log --oneline --all\ngit branch -vv
+ 1055  git commit --amend -m "Add README and update .gitignore ammend"
+ 1056  git log --oneline --all
+ 1057  git push --force origin feature
+ 1058  git log --oneline --all
+ 1059  git checkout main\nls -a
+ 1060  git merge feature\nls -a
